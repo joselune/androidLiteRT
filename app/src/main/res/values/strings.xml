@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Localagents</string>
+    <string name="title_activity_setup_page">SetupPage</string>
+</resources>
